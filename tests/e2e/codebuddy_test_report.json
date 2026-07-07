@@ -1,0 +1,16 @@
+{
+  "url": "https://www.codebuddy.ai/",
+  "title": "Tencent Cloud Code Assistant CodeBuddy – AI Code Editor",
+  "links_count": 28,
+  "buttons_count": 11,
+  "images_count": 52,
+  "images_without_alt": 1,
+  "headings_count": 26,
+  "h1_count": 3,
+  "console_errors": 0,
+  "performance": {
+    "domContentLoaded": 1053,
+    "loadComplete": 4271,
+    "firstPaint": 1080
+  }
+}

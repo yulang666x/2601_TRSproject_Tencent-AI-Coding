@@ -1,0 +1,72 @@
+.character-selector {
+  padding: 24px;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.character-selector h3 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.character-card {
+  padding: 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.character-card:hover {
+  border-color: var(--char-color);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.character-card.selected {
+  border-color: var(--char-color);
+  background: linear-gradient(135deg, var(--char-color) 0%, rgba(255, 255, 255, 0.1) 100%);
+}
+
+.character-avatar {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.character-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.character-description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.character-personality {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.personality-tag {
+  padding: 4px 12px;
+  background: var(--char-color);
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}

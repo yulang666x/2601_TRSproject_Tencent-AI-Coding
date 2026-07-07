@@ -1,0 +1,326 @@
+/* 属性面板样式 - 古风UI设计 */
+
+.attributes-panel {
+  /* 纸绢质感背景：暖米色渐变 */
+  background: linear-gradient(135deg, #fdf6e3 0%, #f5e6c8 50%, #fdf6e3 100%);
+  border: 2px solid #c9a961;
+  border-radius: 12px;
+  padding: 20px;
+  /* 内嵌阴影模拟卷轴质感 */
+  box-shadow: 0 4px 20px rgba(139, 69, 19, 0.15), inset 0 1px 3px rgba(255, 255, 255, 0.5);
+  font-family: 'KaiTi', 'STKaiti', '楷体', 'SimSun', '宋体', serif;
+  color: #4a3728;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 顶部装饰条 */
+.attributes-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #8b0000 0%, #daa520 50%, #8b0000 100%);
+}
+
+/* ===== 头部区域 ===== */
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d4b481;
+  margin-bottom: 20px;
+}
+
+.character-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.character-avatar {
+  font-size: 42px;
+  /* 头像背景圆形描金 */
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, #fff8e7 0%, #f0d9a0 100%);
+  border: 2px solid #c9a961;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(201, 169, 97, 0.4);
+}
+
+.character-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.character-name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #6b1f1f;
+  letter-spacing: 2px;
+}
+
+.character-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 等级标签 */
+.character-level {
+  display: inline-block;
+  padding: 2px 10px;
+  background: linear-gradient(135deg, #8b0000 0%, #c41e3a 100%);
+  color: #fdf6e3;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 1px 3px rgba(139, 0, 0, 0.3);
+}
+
+/* 称号标签 */
+.character-title {
+  display: inline-block;
+  padding: 2px 10px;
+  background: linear-gradient(135deg, #daa520 0%, #f0c040 100%);
+  color: #4a3728;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 1px 3px rgba(218, 165, 32, 0.4);
+}
+
+/* 刷新按钮 */
+.refresh-btn {
+  background: linear-gradient(135deg, #c9a961 0%, #daa520 100%);
+  border: 2px solid #b8941f;
+  color: #fdf6e3;
+  font-size: 20px;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(201, 169, 97, 0.4);
+}
+
+.refresh-btn:hover {
+  transform: rotate(180deg);
+  box-shadow: 0 4px 12px rgba(201, 169, 97, 0.6);
+}
+
+.refresh-btn:active {
+  transform: rotate(180deg) scale(0.95);
+}
+
+/* ===== 属性列表区域 ===== */
+.attributes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.attribute-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.attribute-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.attribute-icon {
+  font-size: 18px;
+}
+
+.attribute-label {
+  flex: 1;
+  color: #6b4226;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.attribute-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #8b0000;
+  min-width: 36px;
+  text-align: right;
+}
+
+/* 进度条容器 */
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e8d8b0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #c9a961;
+  box-shadow: inset 0 1px 2px rgba(139, 69, 19, 0.2);
+}
+
+/* 进度条填充 */
+.progress-fill {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 进度条流光效果 */
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.4) 50%, transparent 100%);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ===== 无数据状态 ===== */
+.no-attributes {
+  text-align: center;
+  padding: 40px 20px;
+  color: #b8941f;
+  font-size: 15px;
+}
+
+.no-attributes p {
+  margin: 0;
+}
+
+/* ===== 成就区域 ===== */
+.achievements-section {
+  padding-top: 16px;
+  border-top: 1px solid #d4b481;
+}
+
+.section-title {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  color: #6b1f1f;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #c9a961;
+}
+
+.achievements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, rgba(255, 248, 231, 0.8) 0%, rgba(240, 217, 160, 0.4) 100%);
+  border: 1px solid #d4b481;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(201, 169, 97, 0.3);
+}
+
+.achievement-icon {
+  font-size: 24px;
+  /* 成就图标背景描金圆框 */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, #fff8e7 0%, #f0d9a0 100%);
+  border: 1px solid #c9a961;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.achievement-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.achievement-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #6b1f1f;
+  margin-bottom: 2px;
+  letter-spacing: 1px;
+}
+
+.achievement-description {
+  font-size: 12px;
+  color: #8b6f47;
+}
+
+/* 无成就状态 */
+.no-achievements {
+  text-align: center;
+  padding: 24px 20px;
+  color: #b8941f;
+  font-size: 14px;
+}
+
+.no-achievements p {
+  margin: 0;
+}
+
+/* ===== 响应式适配 ===== */
+@media (max-width: 480px) {
+  .attributes-panel {
+    padding: 14px;
+  }
+
+  .character-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 32px;
+  }
+
+  .character-name {
+    font-size: 18px;
+  }
+
+  .character-level,
+  .character-title {
+    font-size: 12px;
+  }
+}

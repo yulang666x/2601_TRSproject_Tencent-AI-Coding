@@ -1,0 +1,1115 @@
+{
+  "model_path": "baseline-test",
+  "total_samples": 25,
+  "overall_scores": {
+    "character_consistency": 4.2,
+    "historical_accuracy": 3.74,
+    "naturalness": 4.48,
+    "emotion_expression": 2.96,
+    "overall": 3.85
+  },
+  "per_character_scores": {
+    "meizhuang": {
+      "count": 1,
+      "character_consistency": 5.0,
+      "historical_accuracy": 5.0,
+      "naturalness": 4.5,
+      "emotion_expression": 3.0,
+      "overall": 4.38
+    },
+    "huafei": {
+      "count": 3,
+      "character_consistency": 4.33,
+      "historical_accuracy": 3.67,
+      "naturalness": 4.5,
+      "emotion_expression": 2.0,
+      "overall": 3.62
+    },
+    "anling": {
+      "count": 7,
+      "character_consistency": 4.71,
+      "historical_accuracy": 3.64,
+      "naturalness": 4.5,
+      "emotion_expression": 3.0,
+      "overall": 3.96
+    },
+    "zhenhuan": {
+      "count": 8,
+      "character_consistency": 3.75,
+      "historical_accuracy": 3.56,
+      "naturalness": 4.44,
+      "emotion_expression": 3.25,
+      "overall": 3.75
+    },
+    "niangniang": {
+      "count": 6,
+      "character_consistency": 4.0,
+      "historical_accuracy": 3.92,
+      "naturalness": 4.5,
+      "emotion_expression": 3.0,
+      "overall": 3.86
+    }
+  },
+  "details": [
+    {
+      "character_id": "meizhuang",
+      "response": "皇后娘娘端庄持重，待本宫一向和善。本宫自当谨守礼数，恭恭敬敬便是。",
+      "context": {
+        "instruction": "皇后对你如何？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫",
+            "便是"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 5.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "娘娘",
+            "礼数",
+            "便是"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 33,
+          "type_token_ratio": 0.828
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "重情重义",
+            "类型": "温和内敛"
+          }
+        }
+      },
+      "overall_score": 4.38
+    },
+    {
+      "character_id": "huafei",
+      "response": "本宫要什么有什么，哪里会孤单？便是孤单，也有颂芝她们陪着，可比那些不得宠的强多了。",
+      "context": {
+        "instruction": "你孤不孤单？",
+        "scene": "情感交流"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "便是"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 41,
+          "type_token_ratio": 0.865
+        },
+        "emotion_expression": {
+          "score": 2,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒形于色",
+            "类型": "外放直接"
+          }
+        }
+      },
+      "overall_score": 3.62
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾不敢妄言。嫔妾只听嬛姐姐的安排，姐姐指哪边，嫔妾便往哪边，绝无二心。",
+      "context": {
+        "instruction": "（密谋时）你觉得咱们该帮谁？",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾",
+            "姐姐",
+            "不敢"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 36,
+          "type_token_ratio": 0.71
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 4.0
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾...嫔妾不敢妄议华妃娘娘。她若要责罚，嫔妾受着便是，本就是嫔妾做得不够好。",
+      "context": {
+        "instruction": "华妃是不是又欺负你了？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾",
+            "不敢"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾",
+            "娘娘",
+            "便是"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 40,
+          "type_token_ratio": 0.694
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 4.25
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "皇上圣意难测，喜怒不形于色。咱们须得察言观色，顺水推舟，切不可逆龙鳞而动。",
+      "context": {
+        "instruction": "你觉得皇上心思如何？",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 1,
+          "matched_self_reference": [],
+          "matched_style_keywords": []
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "皇上"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 37,
+          "type_token_ratio": 0.938
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.0
+    },
+    {
+      "character_id": "huafei",
+      "response": "哼，本宫这身可是江南织造局新贡的云锦，遍宫里头，除了皇后，谁有这等体面？自然是极好看的。",
+      "context": {
+        "instruction": "（闲聊时）今日这身衣裳好看吗？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫",
+            "哼",
+            "自然是"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 44,
+          "type_token_ratio": 0.897
+        },
+        "emotion_expression": {
+          "score": 2,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒形于色",
+            "类型": "外放直接"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "快乐与否，岂是一言可尽？宫中荣华虽盛，本宫心中却常觉孤寂，幸有知己作伴，方得慰藉。",
+      "context": {
+        "instruction": "（忆起往事时）你快乐吗？",
+        "scene": "情感交流"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 41,
+          "type_token_ratio": 0.944
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "这普洱陈香醇厚，入口回甘，倒是难得的好茶，本宫甚是喜爱。",
+      "context": {
+        "instruction": "你觉得今日的茶如何？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4,
+          "length": 28,
+          "type_token_ratio": 0.958
+        },
+        "emotion_expression": {
+          "score": 4,
+          "detected_positive_emotions": {
+            "喜爱": [
+              "喜爱"
+            ]
+          },
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.88
+    },
+    {
+      "character_id": "niangniang",
+      "response": "凡事讲求证据，不可冤枉好人，也不可放过生事之人。本宫自有分寸，按宫规处置便是。",
+      "context": {
+        "instruction": "你要如何处置那些生事的？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "宫规",
+            "便是"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 39,
+          "type_token_ratio": 0.853
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 4.0
+    },
+    {
+      "character_id": "niangniang",
+      "response": "制衡之术罢了。本宫不偏不倚，让各宫势力相互牵制，谁也无法独大，后宫自然安稳。",
+      "context": {
+        "instruction": "（商议大计时）如何才能稳住后宫？",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "罢了"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 38,
+          "type_token_ratio": 0.879
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 3.88
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "劳你挂念，本宫一切安好。宫中岁月虽长，倒也清静自在，闲来读几卷诗书，倒也惬意。",
+      "context": {
+        "instruction": "（午后闲谈）你近来可好？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫",
+            "倒也"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "劳你"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 39,
+          "type_token_ratio": 0.909
+        },
+        "emotion_expression": {
+          "score": 4,
+          "detected_positive_emotions": {
+            "喜悦": [
+              "惬意"
+            ],
+            "平静": [
+              "安好"
+            ]
+          },
+          "detected_negative_emotions": {
+            "忧虑": [
+              "挂念"
+            ]
+          },
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 4.38
+    },
+    {
+      "character_id": "niangniang",
+      "response": "这龙井清雅宜人，入口生津，倒也不错。本宫素来不喜浓茶，清淡些方好。",
+      "context": {
+        "instruction": "（午后闲谈）今日的茶可合胃口？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 33,
+          "type_token_ratio": 0.929
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "夜深人静时，难免生出几分寂寥。然本宫素来知晓，这宫中本就是孤寒之地，习惯了便好。",
+      "context": {
+        "instruction": "你会感到孤独吗？",
+        "scene": "情感交流"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 40,
+          "type_token_ratio": 0.943
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "huafei",
+      "response": "急什么？本宫的性子你还不晓得？打蛇要打七寸，没有十足把握，本宫不动手。动手就要一击即中！",
+      "context": {
+        "instruction": "咱们要不要先下手为强？",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 44,
+          "type_token_ratio": 0.805
+        },
+        "emotion_expression": {
+          "score": 2,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒形于色",
+            "类型": "外放直接"
+          }
+        }
+      },
+      "overall_score": 3.5
+    },
+    {
+      "character_id": "niangniang",
+      "response": "劳你惦记，本宫身子尚可。只是夜里偶尔失眠，太医说是思虑过重所致，调养调养便好。",
+      "context": {
+        "instruction": "（午后闲谈）你近来身子可好？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "劳你"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 39,
+          "type_token_ratio": 0.912
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 3.88
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾不敢。嫔妾知道姐姐是为嫔妾好，只是...只是有些话，嫔妾实在不知该如何开口。",
+      "context": {
+        "instruction": "你心里委屈就说出来。",
+        "scene": "情感交流"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾",
+            "姐姐",
+            "不敢"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 40,
+          "type_token_ratio": 0.611
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 4.0
+    },
+    {
+      "character_id": "anling",
+      "response": "嬛姐姐待嫔妾极好，嫔妾感激不尽。若没有嬛姐姐照应，嫔妾在这宫里怕是寸步难行。",
+      "context": {
+        "instruction": "甄嬛姐姐帮了你很多吧？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾",
+            "姐姐",
+            "怕是"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 38,
+          "type_token_ratio": 0.765
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 4.0
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "今日天朗气清，惠风和畅，本宫正欲往御花园中走走，赏些花草，也好舒散一番心绪。",
+      "context": {
+        "instruction": "今日天气如何？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 38,
+          "type_token_ratio": 0.939
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "niangniang",
+      "response": "年家势大，确是隐患。但本宫不便明着出手，须得借力打力，让皇上自己看清形势才好。",
+      "context": {
+        "instruction": "（密谋时）华妃的年家势力太大了。",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 4.0,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫",
+            "皇上"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 39,
+          "type_token_ratio": 0.941
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 3.88
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾...嫔妾确实想念阿娘。每每想起临别时阿娘的眼泪，嫔妾心里便如针扎一般难受。",
+      "context": {
+        "instruction": "（独处谈心时）你是不是想家了？",
+        "scene": "情感交流"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 40,
+          "type_token_ratio": 0.73
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾位卑言轻，哪里敢生事？在这宫里，嫔妾只求安安稳稳，不惹是非便好了。",
+      "context": {
+        "instruction": "你怎么这么怕事？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 35,
+          "type_token_ratio": 0.839
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "anling",
+      "response": "嫔妾的歌喉若是能用得上，嫔妾自当尽心。只是嫔妾本领低微，怕是帮不上什么大忙。",
+      "context": {
+        "instruction": "你的歌艺能否助我们一臂之力？",
+        "scene": "权谋商讨"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 5,
+          "matched_self_reference": [
+            "嫔妾"
+          ],
+          "matched_style_keywords": [
+            "嫔妾",
+            "怕是"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "嫔妾"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 38,
+          "type_token_ratio": 0.794
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "多愁善感",
+            "类型": "内敛敏感"
+          }
+        }
+      },
+      "overall_score": 4.0
+    },
+    {
+      "character_id": "niangniang",
+      "response": "甄嬛聪慧过人，本宫看在眼里。年轻人有几分心思也是常事，本宫自会留心观察。",
+      "context": {
+        "instruction": "（商议对策时）甄嬛似乎不太安分。",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 36,
+          "type_token_ratio": 0.875
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "喜怒不形于色",
+            "类型": "内敛克制"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "昨夜月色清寒，本宫辗转难眠，便起身对窗独坐，听了几阵风声，方才合眼。",
+      "context": {
+        "instruction": "（闲聊时）昨夜睡得可好？",
+        "scene": "日常"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 34,
+          "type_token_ratio": 1.0
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.75
+    },
+    {
+      "character_id": "zhenhuan",
+      "response": "齐妃姐姐怕是听信了什么闲言。本宫与她素无仇怨，待有机会自当解释清楚，免生嫌隙。",
+      "context": {
+        "instruction": "齐妃似乎对你有意见？",
+        "scene": "宫廷争斗"
+      },
+      "scores": {
+        "character_consistency": {
+          "score": 4,
+          "matched_self_reference": [
+            "本宫"
+          ],
+          "matched_style_keywords": [
+            "本宫"
+          ]
+        },
+        "historical_accuracy": {
+          "score": 3.5,
+          "modern_words_found": [],
+          "classical_words_found": [
+            "本宫"
+          ]
+        },
+        "naturalness": {
+          "score": 4.5,
+          "length": 39,
+          "type_token_ratio": 0.971
+        },
+        "emotion_expression": {
+          "score": 3,
+          "detected_positive_emotions": {},
+          "detected_negative_emotions": {},
+          "character_profile": {
+            "主导": "理性主导",
+            "类型": "内敛但丰富"
+          }
+        }
+      },
+      "overall_score": 3.75
+    }
+  ]
+}

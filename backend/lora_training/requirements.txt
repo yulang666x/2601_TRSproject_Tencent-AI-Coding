@@ -1,0 +1,20 @@
+# 甄嬛传角色对话系统 - LoRA 微调训练依赖
+# 安装命令: pip install -r requirements.txt
+
+# HuggingFace Transformers - 模型加载与训练核心库
+transformers>=4.41.0
+
+# PEFT - 参数高效微调库（LoRA 实现）
+peft>=0.11.0
+
+# Datasets - 数据集加载与处理
+datasets>=2.19.0
+
+# PyTorch - 深度学习框架
+torch>=2.1.0
+
+# Accelerate - 分布式训练加速
+accelerate>=0.30.0
+
+# BitsAndBytes - 量化加载（QLoRA 4bit 量化，降低显存占用）
+bitsandbytes>=0.43.0

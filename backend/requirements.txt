@@ -1,0 +1,9 @@
+# 甄嬛传角色对话系统 - 后端服务依赖
+# Flask Web 框架
+flask
+# Flask 跨域资源共享扩展
+flask-cors
+# Ollama Python 客户端
+ollama
+# 数据校验库
+pydantic
